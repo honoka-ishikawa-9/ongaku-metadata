@@ -1,0 +1,63 @@
+# =============================================================================
+# No Comment
+# =============================================================================
+
+
+[148e027be7c40bfd920fdfc4bf01a1c5]
+catalognumber = "POCE-1432"
+date = "2016-05-04"
+album = "青春は食べ物です / petit milady"
+tracks = [
+    [1, "青春は食べ物です", "petit milady", 2],
+    [2, "Unknown Love Bakery", "petit milady", 1],
+    [3, "青春は食べ物です (Instrumental)", "petit milady", 1],
+    [4, "Unknown Love Bakery (Instrumental)", "petit milady", 1],
+]
+links = ["https://musicbrainz.org/release/3c693779-a4a1-4ed1-9aa7-fbb5df459bf0", "https://vgmdb.net/album/57772"]
+
+[a65c912562d0419f804dd062a229433e]
+catalognumber = "POCE-9417"
+date = "2016-05-04"
+album = "青春は食べ物です / petit milady Disc 1 (CD)"
+tracks = [
+    [1, "青春は食べ物です", "petit milady", 1],
+    [2, "Unknown Love Bakery", "petit milady", 1],
+    [3, "青春は食べ物です (Instrumental)", "petit milady", 1],
+    [4, "Unknown Love Bakery (Instrumental)", "petit milady", 1],
+]
+links = ["https://musicbrainz.org/release/e8c7cd8c-ba8b-4a10-a30d-4065c6735829", "https://vgmdb.net/album/57773"]
+
+[fcacd0b089c51e139b0685afb71754c4]
+catalognumber = "POCE-9416"
+date = "2016-05-04"
+album = "青春は食べ物です / petit milady Disc 2 (DVD)"
+tracks = [
+    [1, "青春は食べ物です [Music Video]", "petit milady", 1],
+]
+links = ["https://musicbrainz.org/release/e8c7cd8c-ba8b-4a10-a30d-4065c6735829", "https://vgmdb.net/album/57773"]
+
+[df157b93b04b6f184f0174fc79eddf7f]
+catalognumber = "JDE-003"
+date = "2016-11-03"
+album = "パンでPeace! オリジナルサウンドトラック〜パンでMusic!〜"
+tracks = [
+    [1, "パンでPeace!", "", 1],
+    [2, "お母さんのサンドイッチ", "", 1],
+    [3, "だ、だれ?", "", 1],
+    [4, "フランスパンの兵隊", "", 1],
+    [5, "パン友ができました", "", 1],
+    [6, "これは武器", "", 1],
+    [7, "Milk mustache", "", 1],
+    [8, "淡い塩味", "", 1],
+    [9, "ふわふゆベーカリー", "", 1],
+    [10, "みんなでパン作り", "", 1],
+    [11, "横たわるチョココロネ", "", 1],
+    [12, "恐怖の体重計", "", 1],
+    [13, "廻るバスケット", "", 1],
+    [14, "喫茶猫のしっぽ", "", 1],
+    [15, "魅惑のクロワッサン", "", 1],
+    [16, "Maternal love", "", 1],
+    [17, "思い出のパン", "", 1],
+    [18, "お泊まり会", "", 1],
+]
+links = ["https://vgmdb.net/album/100980"]
