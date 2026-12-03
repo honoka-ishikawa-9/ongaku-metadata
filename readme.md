@@ -10,7 +10,6 @@
     <img src="https://img.shields.io/badge/Main_Project-Ongaku_Risu-blue?style=for-the-badge" alt="Main Project">
   </a>
   <img src="https://img.shields.io/badge/Format-TOML-green?style=for-the-badge" alt="Format">
-  <img src="https://img.shields.io/badge/License-CC0-lightgrey?style=for-the-badge" alt="License">
 </p>
 
 
