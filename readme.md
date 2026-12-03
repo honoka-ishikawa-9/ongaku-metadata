@@ -69,8 +69,8 @@ album = "アイスキャンディー / MAKO"
 # 歌曲格式：[音轨号, 标题, 艺术家, 标记]
 # 标记状态：0 = 未知, 1 = 已听, 2 = 喜欢
 tracks = [
-    [1, "アイスキャンディー", "MAKO", 2],
-    [2, "あいコトバ", "MAKO", 2],
+    [1, "アイスキャンディー", "MAKO", 0],
+    [2, "あいコトバ", "MAKO", 0],
 ]
 links = ["https://musicbrainz.org/release/242a4cdc...", "https://vgmdb.net/album/61120"]
 ```

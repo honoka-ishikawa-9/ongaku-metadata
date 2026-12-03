@@ -51,5 +51,5 @@ def _collect_toml_info() -> dict[str, tuple[int, str, str, str]]:
 
 if __name__ == "__main__":
     info = _collect_toml_info()
-    Path("mdf_track.json").write_text(json.dumps(info, ensure_ascii=False, indent=4), encoding="utf-8")
+    Path("track_mdf.json").write_text(json.dumps(info, ensure_ascii=False, indent=4), encoding="utf-8")
 

@@ -8,10 +8,10 @@ catalognumber = "GNCA-0395"
 date = "2015-08-26"
 album = "初めてガールズ!"
 tracks = [
-    [1, "初めてガールズ!", "Ray", 1],
-    [2, "My Future", "Ray", 1],
-    [3, "初めてガールズ!", "一年藤組", 1],
-    [4, "初めてガールズ! <instrumental>", "Ray", 1],
-    [5, "My Future <instrumental>", "Ray", 1],
+    [1, "初めてガールズ!", "Ray", 0],
+    [2, "My Future", "Ray", 0],
+    [3, "初めてガールズ!", "一年藤組", 0],
+    [4, "初めてガールズ! <instrumental>", "Ray", 0],
+    [5, "My Future <instrumental>", "Ray", 0],
 ]
 links = ["https://musicbrainz.org/release/33553099-4022-4305-9744-c3ff2815fd6f"]
