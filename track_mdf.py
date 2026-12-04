@@ -29,7 +29,7 @@ def _collect_toml_commit_info() -> dict[str, tuple[str, str]]:
 
 def _collect_toml_info() -> dict[str, tuple[int, str, str, str]]:
     """
-    :return: {"toml_rel_path": ("albums_num", "description", "author", "date"), ...}
+    :return: {"toml_rel_path": ("albums_num", "author", "date", "description"), ...}
     """
     commit_info = _collect_toml_commit_info()
     info: dict[str, tuple[int, str, str, str]] = {}
@@ -45,7 +45,7 @@ def _collect_toml_info() -> dict[str, tuple[int, str, str, str]]:
             else:
                 break
         rel_path = f.relative_to(".").as_posix()
-        info[rel_path] = (albums_num, description.strip(), *commit_info[rel_path])
+        info[rel_path] = (albums_num, *commit_info[rel_path], description.strip())
 
     return info
 
