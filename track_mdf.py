@@ -2,13 +2,11 @@ import json
 import subprocess
 from pathlib import Path
 import tomllib
+from datetime import datetime
 
 
-def _collect_toml_commit_info() -> dict[str, tuple[str, str]]:
-    """
-    :return: {"toml_rel_path": ("author", "date"), ...}
-    """
-    info: dict[str, tuple[str, str]] = {}
+def _collect_toml_commit_info() -> dict[str, dict]:
+    info = {}
 
     cmd = ["git", "-c", "core.quotePath=false", 
            "log", "--format=%x1e%an%x1f%aI", "--name-only"]
@@ -19,20 +17,18 @@ def _collect_toml_commit_info() -> dict[str, tuple[str, str]]:
         if not record:
             continue
         header, *files = record.splitlines()
-        author, date = header.split("\x1f", 1)
+        author, time = header.split("\x1f", 1)
+        time = datetime.fromisoformat(time).strftime("%Y-%m-%d %H:%M:%S")
         for f in files:
             f = f.strip()
             if f.endswith(".toml") and f not in info:
-                info[f] = (author, date)
+                info[f] = {"author": author, "time": time}
     return info
 
 
-def _collect_toml_info() -> dict[str, tuple[int, str, str, str]]:
-    """
-    :return: {"toml_rel_path": ("albums_num", "author", "date", "description"), ...}
-    """
+def _collect_toml_info() -> dict[str, dict]:
     commit_info = _collect_toml_commit_info()
-    info: dict[str, tuple[int, str, str, str]] = {}
+    info = {}
 
     for f in Path(".").rglob("*.toml"):
         text = f.read_text(encoding="utf-8")
@@ -45,7 +41,8 @@ def _collect_toml_info() -> dict[str, tuple[int, str, str, str]]:
             else:
                 break
         rel_path = f.relative_to(".").as_posix()
-        info[rel_path] = (albums_num, *commit_info[rel_path], description.strip())
+        info[rel_path] = {"albums_num": albums_num, "description": description.strip(), 
+                          **commit_info[rel_path]}
 
     return info
 
